@@ -1,0 +1,709 @@
+{
+  "owner_id": "investor_demo_01",
+  "disclaimer": "All investor contacts and personal relationship edges in this dataset are 100% synthetic (is_synthetic=1) for prototype demonstration. Overlaps with real executives use only career histories disclosed in official SEBI Regulation 30 exchange filings.",
+  "contacts": [
+    {
+      "person_id": "syn_01",
+      "canonical_name": "Vikramaditya Menon",
+      "degree": 1,
+      "how_known": "Former MBA project partner; worked closely at SBI Treasury (2013-2019)",
+      "strength": 0.92,
+      "last_interaction_date": "2026-10-18",
+      "current_role": "Managing Partner",
+      "current_organization": "Peninsula Credit Advisors",
+      "alma_mater": "IIM Ahmedabad; Delhi School of Economics",
+      "sector_tags": "Banking & Financial Services, Credit, Treasury",
+      "bio_summary": "18 years in Indian banking treasury, ALM, and stressed asset resolution; overlapped with SBI senior leadership through 2019.",
+      "employments": [
+        { "organization_name": "State Bank of India", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "HDFCBANK", "role_title": "VP - Treasury & Capital Markets", "start_year": 2013, "end_year": 2019 },
+        { "organization_name": "Peninsula Credit Advisors", "mapped_company_id": null, "rel": "advisor", "related_portfolio_company_id": "CHOLAFIN", "role_title": "Managing Partner", "start_year": 2020, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_02",
+      "canonical_name": "Meenakshi Deshmukh",
+      "degree": 1,
+      "how_known": "Co-panelist at Mumbai Institutional Finance Forum (2023)",
+      "strength": 0.84,
+      "last_interaction_date": "2026-08-12",
+      "current_role": "Director - South Asia Infrastructure Finance",
+      "current_organization": "World Bank Group",
+      "alma_mater": "Delhi School of Economics; London School of Economics",
+      "sector_tags": "Banking & Financial Services, Development Finance, Governance",
+      "bio_summary": "Senior multilateral finance specialist at World Bank Group (2018-present) covering capital mobilization and risk governance.",
+      "employments": [
+        { "organization_name": "World Bank Group", "mapped_company_id": null, "rel": "regulator_institution", "related_portfolio_company_id": "HDFCBANK", "role_title": "Senior Financial Officer", "start_year": 2018, "end_year": 2026 }
+      ]
+    },
+    {
+      "person_id": "syn_03",
+      "canonical_name": "Suresh Kulkarni",
+      "degree": 1,
+      "how_known": "Former banking credit committee colleague (2019-2022)",
+      "strength": 0.88,
+      "last_interaction_date": "2026-09-29",
+      "current_role": "Chief Risk Advisor",
+      "current_organization": "Sahyadri FinTech Risk Partners",
+      "alma_mater": "ICAI; University of Pune",
+      "sector_tags": "Banking & Financial Services, Risk Management, PSU Banking",
+      "bio_summary": "Veteran PSU bank credit & risk executive across Bank of Baroda (2016-2021) and Indian Bank (2021-2024).",
+      "employments": [
+        { "organization_name": "Bank of Baroda", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "HDFCBANK", "role_title": "General Manager - Credit Risk", "start_year": 2016, "end_year": 2021 },
+        { "organization_name": "Indian Bank", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "HDFCBANK", "role_title": "Chief Risk Officer", "start_year": 2021, "end_year": 2024 }
+      ]
+    },
+    {
+      "person_id": "syn_04",
+      "canonical_name": "Rohan Khaitan",
+      "degree": 1,
+      "how_known": "Law school friend & M&A legal diligence sounding board",
+      "strength": 0.89,
+      "last_interaction_date": "2026-11-22",
+      "current_role": "Senior M&A Counsel",
+      "current_organization": "Khaitan & Co",
+      "alma_mater": "Jesus College, Cambridge; National Law School Bengaluru",
+      "sector_tags": "Banking & Financial Services, Electronics Manufacturing, Corporate Governance, M&A",
+      "bio_summary": "Corporate M&A and private equity partner at Khaitan & Co since 2011; advises EMS and financial services boards.",
+      "employments": [
+        { "organization_name": "Khaitan & Co", "mapped_company_id": null, "rel": "advisor", "related_portfolio_company_id": "HDFCBANK", "role_title": "Partner - Corporate & M&A", "start_year": 2011, "end_year": 2026 },
+        { "organization_name": "Syrma SGS Technology Limited", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "KAYNES", "role_title": "Legal Board Observer", "start_year": 2022, "end_year": 2026 }
+      ]
+    },
+    {
+      "person_id": "syn_05",
+      "canonical_name": "Devika Subramanian",
+      "degree": 2,
+      "bridge_person_id": "syn_04",
+      "bridge_context": "Worked alongside Rohan Khaitan on Khaitan & Co banking restructuring deals (2018-2023)",
+      "how_known": "2nd-degree via Rohan Khaitan; DSE & Lady Shri Ram College alumna",
+      "strength": 0.72,
+      "last_interaction_date": null,
+      "current_role": "VP - Regulatory & Governance",
+      "current_organization": "Kotak Alternate Assets",
+      "alma_mater": "Lady Shri Ram College; Delhi School of Economics",
+      "sector_tags": "Banking & Financial Services, Governance",
+      "bio_summary": "Specializes in RBI board governance and institutional bank capital mandates.",
+      "employments": [
+        { "organization_name": "Khaitan & Co", "mapped_company_id": null, "rel": "advisor", "related_portfolio_company_id": "HDFCBANK", "role_title": "Principal Associate", "start_year": 2017, "end_year": 2023 }
+      ]
+    },
+    {
+      "person_id": "syn_06",
+      "canonical_name": "Lakshmi Narayan",
+      "degree": 1,
+      "how_known": "Met during SEBI depository infrastructure working group (2022)",
+      "strength": 0.81,
+      "last_interaction_date": "2026-07-14",
+      "current_role": "Principal Advisor - Market Infra",
+      "current_organization": "ClearBridge Capital Tech",
+      "alma_mater": "IIM Calcutta",
+      "sector_tags": "Banking & Financial Services, Market Infrastructure",
+      "bio_summary": "Former Head of Product & Settlement Operations at CDSL (2015-2022); understands demat growth and regulatory oversight.",
+      "employments": [
+        { "organization_name": "Central Depository Services (India) Limited", "mapped_company_id": "CDSL", "rel": "adhoc_company", "related_portfolio_company_id": "CDSL", "role_title": "SVP - Operations & Risk", "start_year": 2015, "end_year": 2022 }
+      ]
+    },
+    {
+      "person_id": "syn_07",
+      "canonical_name": "Dr. Arvind Natarajan",
+      "degree": 1,
+      "how_known": "Ex-portfolio company technical advisor met in Hyderabad (2021)",
+      "strength": 0.90,
+      "last_interaction_date": "2026-11-03",
+      "current_role": "SVP - Global API Manufacturing",
+      "current_organization": "Cipla Limited",
+      "alma_mater": "ICT Mumbai; PhD Organic Chemistry",
+      "sector_tags": "Pharmaceuticals & Healthcare, API, USFDA",
+      "bio_summary": "22 years in API process R&D and USFDA compliance; worked at Sun Pharma API unit (2014-2020) before joining Cipla.",
+      "employments": [
+        { "organization_name": "Sun Pharmaceutical Industries Limited", "mapped_company_id": "SUNPHARMA", "rel": "portfolio_company", "related_portfolio_company_id": "SUNPHARMA", "role_title": "VP - API Operations & R&D", "start_year": 2014, "end_year": 2020 },
+        { "organization_name": "Cipla Limited", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "SUNPHARMA", "role_title": "SVP - Global API Manufacturing", "start_year": 2020, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_08",
+      "canonical_name": "Priya Venkatesh",
+      "degree": 1,
+      "how_known": "Former healthcare M&A banker from mutual analyst cohort",
+      "strength": 0.85,
+      "last_interaction_date": "2026-10-20",
+      "current_role": "VP - Corporate Development & M&A",
+      "current_organization": "Dr. Reddy's Laboratories",
+      "alma_mater": "IIM Bangalore",
+      "sector_tags": "Pharmaceuticals & Healthcare, Cross-Border M&A",
+      "bio_summary": "Leads global specialty & generic brand acquisitions; deep insight on US commercial synergies and integration risks.",
+      "employments": [
+        { "organization_name": "Dr. Reddy's Laboratories", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "SUNPHARMA", "role_title": "VP - Corporate Development", "start_year": 2019, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_09",
+      "canonical_name": "Nikhil Chawla",
+      "degree": 2,
+      "bridge_person_id": "syn_07",
+      "bridge_context": "Co-authored USFDA API DMF filings with Dr. Arvind Natarajan (2017-2020)",
+      "how_known": "2nd-degree via Dr. Arvind Natarajan",
+      "strength": 0.74,
+      "last_interaction_date": null,
+      "current_role": "US Specialty Pharma Regulatory Partner",
+      "current_organization": "Vanguard LifeSciences Advisory",
+      "alma_mater": "Rutgers University",
+      "sector_tags": "Pharmaceuticals & Healthcare, US Specialty",
+      "bio_summary": "Advises Indian pharma acquirers on US commercial transition and Organon/Merck legacy product supply chains.",
+      "employments": [
+        { "organization_name": "Sun Pharmaceutical Industries Limited", "mapped_company_id": "SUNPHARMA", "rel": "portfolio_company", "related_portfolio_company_id": "SUNPHARMA", "role_title": "Principal Regulatory Consultant", "start_year": 2016, "end_year": 2020 }
+      ]
+    },
+    {
+      "person_id": "syn_10",
+      "canonical_name": "Karthik Balasubramanian",
+      "degree": 1,
+      "how_known": "Engineering batchmate & Chennai industrial manufacturing contact",
+      "strength": 0.91,
+      "last_interaction_date": "2026-11-18",
+      "current_role": "Chief Operating Officer",
+      "current_organization": "Avalon Precision EMS",
+      "alma_mater": "NIT Trichy",
+      "sector_tags": "Electronics Manufacturing, EMS & Semiconductor OSAT",
+      "bio_summary": "16 years scaling SMT lines and industrial box-build EMS plants; ex-VP Operations at Syrma SGS Technology (2018-2024).",
+      "employments": [
+        { "organization_name": "Syrma SGS Technology Limited", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "KAYNES", "role_title": "VP - Operations & SMT", "start_year": 2018, "end_year": 2024 },
+        { "organization_name": "Syrma SGS Technology Limited", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "DIXON", "role_title": "VP - Operations & SMT", "start_year": 2018, "end_year": 2024 }
+      ]
+    },
+    {
+      "person_id": "syn_11",
+      "canonical_name": "Ananya Iyer",
+      "degree": 1,
+      "how_known": "Met during India EV Supply Chain Roundtable (2024)",
+      "strength": 0.83,
+      "last_interaction_date": "2026-09-08",
+      "current_role": "Head - Electronics Sourcing",
+      "current_organization": "Bosch Automotive Electronics India",
+      "alma_mater": "IIT Madras",
+      "sector_tags": "Electronics Manufacturing, Automotive Customer",
+      "bio_summary": "Manages Tier-1 automotive PCB & power electronics procurement in India; evaluates Kaynes & Dixon qualification audits.",
+      "employments": [
+        { "organization_name": "Bosch Automotive Electronics India", "mapped_company_id": null, "rel": "supplier_customer", "related_portfolio_company_id": "KAYNES", "role_title": "Head - Electronics Sourcing", "start_year": 2019, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_12",
+      "canonical_name": "Prashant Nair",
+      "degree": 2,
+      "bridge_person_id": "syn_10",
+      "bridge_context": "Worked with Karthik Balasubramanian on PCB/OSAT equipment vendor qualification",
+      "how_known": "2nd-degree via Karthik Balasubramanian",
+      "strength": 0.70,
+      "last_interaction_date": null,
+      "current_role": "Semiconductor Packaging Director",
+      "current_organization": "Gujarat OSAT Engineering",
+      "alma_mater": "IISc Bengaluru",
+      "sector_tags": "Electronics Manufacturing, Semiconductor OSAT",
+      "bio_summary": "Leads cleanroom assembly and wire-bond yield engineering for Sanand OSAT projects.",
+      "employments": [
+        { "organization_name": "Kaynes Semicon Ecosystem", "mapped_company_id": null, "rel": "supplier_customer", "related_portfolio_company_id": "KAYNES", "role_title": "Cleanroom Tooling Consultant", "start_year": 2024, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_13",
+      "canonical_name": "Dr. Kavita Rao",
+      "degree": 1,
+      "how_known": "Family acquaintance & hospital unit-economics advisor",
+      "strength": 0.87,
+      "last_interaction_date": "2026-10-02",
+      "current_role": "COO - Southern Cluster",
+      "current_organization": "Max Healthcare",
+      "alma_mater": "AIIMS Delhi; ISB Hyderabad",
+      "sector_tags": "Pharmaceuticals & Healthcare, Hospitals",
+      "bio_summary": "Former Regional Medical Operations Director at Apollo Hospitals (2016-2022) across Chennai and Coimbatore.",
+      "employments": [
+        { "organization_name": "Apollo Hospitals Enterprise Limited", "mapped_company_id": "APOLLOHOSP", "rel": "portfolio_company", "related_portfolio_company_id": "APOLLOHOSP", "role_title": "Regional Operations Director", "start_year": 2016, "end_year": 2022 },
+        { "organization_name": "Max Healthcare", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "APOLLOHOSP", "role_title": "COO - Southern Cluster", "start_year": 2022, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_14",
+      "canonical_name": "Siddharth Menon",
+      "degree": 1,
+      "how_known": "Coimbatore industrial real-estate & healthcare capex diligence contact",
+      "strength": 0.78,
+      "last_interaction_date": "2026-06-21",
+      "current_role": "Partner - Healthcare Infra",
+      "current_organization": "Kongu Infra Partners",
+      "alma_mater": "Anna University",
+      "sector_tags": "Pharmaceuticals & Healthcare, Hospital Capex",
+      "bio_summary": "Advises brownfield/greenfield hospital land acquisitions and bed commissioning timelines across Tamil Nadu.",
+      "employments": [
+        { "organization_name": "Kongu Infra Partners", "mapped_company_id": null, "rel": "advisor", "related_portfolio_company_id": "APOLLOHOSP", "role_title": "Partner - Healthcare Infra", "start_year": 2018, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_15",
+      "canonical_name": "Wing Cdr. Rajeshwar Singh",
+      "degree": 1,
+      "how_known": "Defence procurement panel acquaintance in Bengaluru",
+      "strength": 0.86,
+      "last_interaction_date": "2026-11-12",
+      "current_role": "Principal Aerospace Systems Advisor",
+      "current_organization": "Deccan Defence Advisory",
+      "alma_mater": "IIT Kanpur",
+      "sector_tags": "Aerospace & Defence, Helicopters & Avionics",
+      "bio_summary": "20 years in rotary-wing maintenance & MoD DPP procurement; familiar with HAL Helicopter Complex programs in Bengaluru/Tumakuru.",
+      "employments": [
+        { "organization_name": "Hindustan Aeronautics Limited", "mapped_company_id": "HAL", "rel": "portfolio_company", "related_portfolio_company_id": "HAL", "role_title": "Flight Test Liaison Officer", "start_year": 2013, "end_year": 2019 },
+        { "organization_name": "Bharat Electronics Limited", "mapped_company_id": null, "rel": "supplier_customer", "related_portfolio_company_id": "HAL", "role_title": "Avionics Program Advisor", "start_year": 2020, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_16",
+      "canonical_name": "Sandeep Chatterjee",
+      "degree": 1,
+      "how_known": "IIT/IIM alumni mentor & enterprise BFSI IT specialist",
+      "strength": 0.89,
+      "last_interaction_date": "2026-10-25",
+      "current_role": "Partner - Banking Cloud Transformation",
+      "current_organization": "Accenture India",
+      "alma_mater": "IIT Kharagpur; IIM Lucknow",
+      "sector_tags": "Information Technology, BFSI IT",
+      "bio_summary": "Led core banking delivery at TCS (2014-2022) and large BFSI vendor RFPs across Infosys and HCLTech.",
+      "employments": [
+        { "organization_name": "Tata Consultancy Services Limited", "mapped_company_id": "TCS", "rel": "portfolio_company", "related_portfolio_company_id": "TCS", "role_title": "Delivery Partner - BFSI", "start_year": 2014, "end_year": 2022 },
+        { "organization_name": "Accenture India", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "INFY", "role_title": "Managing Director", "start_year": 2022, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_17",
+      "canonical_name": "Neha Kapoor",
+      "degree": 1,
+      "how_known": "Former colleague from Bengaluru SaaS/IT investor trip",
+      "strength": 0.82,
+      "last_interaction_date": "2026-09-19",
+      "current_role": "SVP - Enterprise Platforms",
+      "current_organization": "Wipro Limited",
+      "alma_mater": "BITS Pilani",
+      "sector_tags": "Information Technology, Enterprise Cloud",
+      "bio_summary": "Former Infosys Financial Services Practice Lead (2016-2022); benchmarks deal TCV and GenAI pricing compression.",
+      "employments": [
+        { "organization_name": "Infosys Limited", "mapped_company_id": "INFY", "rel": "portfolio_company", "related_portfolio_company_id": "INFY", "role_title": "Practice Lead - Finacle & Cloud", "start_year": 2016, "end_year": 2022 }
+      ]
+    },
+    {
+      "person_id": "syn_18",
+      "canonical_name": "Gaurav Bansal",
+      "degree": 1,
+      "how_known": "College senior working in Noida ER&D engineering services",
+      "strength": 0.79,
+      "last_interaction_date": "2026-08-30",
+      "current_role": "VP - Embedded Engineering",
+      "current_organization": "KPIT Technologies",
+      "alma_mater": "DTU Delhi",
+      "sector_tags": "Information Technology, ER&D",
+      "bio_summary": "Worked in HCLTech Engineering & R&D division (2015-2021) across semiconductor and automotive software accounts.",
+      "employments": [
+        { "organization_name": "HCL Technologies Limited", "mapped_company_id": "HCLTECH", "rel": "adhoc_company", "related_portfolio_company_id": "HCLTECH", "role_title": "Director - ER&D Delivery", "start_year": 2015, "end_year": 2021 }
+      ]
+    },
+    {
+      "person_id": "syn_19",
+      "canonical_name": "Ritika Sharma",
+      "degree": 2,
+      "bridge_person_id": "syn_16",
+      "bridge_context": "Worked with Sandeep Chatterjee on Tier-1 US bank core modernization RFP",
+      "how_known": "2nd-degree via Sandeep Chatterjee",
+      "strength": 0.71,
+      "last_interaction_date": null,
+      "current_role": "Global IT Vendor Governance Lead",
+      "current_organization": "GlobalBank Shared Services",
+      "alma_mater": "XLRI Jamshedpur",
+      "sector_tags": "Information Technology, Enterprise IT Buyer",
+      "bio_summary": "Evaluates TCS, Infosys, and HCLTech AI productivity clauses in global banking renewals.",
+      "employments": [
+        { "organization_name": "GlobalBank Shared Services", "mapped_company_id": null, "rel": "supplier_customer", "related_portfolio_company_id": "TCS", "role_title": "Vendor Governance Lead", "start_year": 2019, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_20",
+      "canonical_name": "Harshvardhan Patel",
+      "degree": 1,
+      "how_known": "Met during Dahej/Ankleshwar chemical cluster site visit (2023)",
+      "strength": 0.88,
+      "last_interaction_date": "2026-10-10",
+      "current_role": "Head - Specialty Intermediates",
+      "current_organization": "Aarti Industries",
+      "alma_mater": "MS University Baroda",
+      "sector_tags": "Specialty Chemicals, Fluorochemicals & Phenolics",
+      "bio_summary": "19 years running continuous nitration & fluorination plants in Gujarat; former Plant Head at Deepak Nitrite (2015-2021).",
+      "employments": [
+        { "organization_name": "Deepak Nitrite Limited", "mapped_company_id": "DEEPAKNTR", "rel": "portfolio_company", "related_portfolio_company_id": "DEEPAKNTR", "role_title": "AVP - Dahej Phenolics Plant", "start_year": 2015, "end_year": 2021 },
+        { "organization_name": "Aarti Industries", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "NAVINFLUOR", "role_title": "Head - Specialty Intermediates", "start_year": 2021, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_21",
+      "canonical_name": "Shruti Joshi",
+      "degree": 1,
+      "how_known": "Chemical engineering symposium acquaintance",
+      "strength": 0.83,
+      "last_interaction_date": "2026-09-02",
+      "current_role": "Principal Scientist - Fluorochemicals",
+      "current_organization": "Gujarat Fluorochemicals",
+      "alma_mater": "IIT Bombay",
+      "sector_tags": "Specialty Chemicals, Fluorochemicals & Ref-Gas",
+      "bio_summary": "Ex-SRF Chemicals R&D Lead (2016-2022) specializing in HFO refrigerant gases and agrochemical CDMO intermediates.",
+      "employments": [
+        { "organization_name": "SRF Limited", "mapped_company_id": "SRF", "rel": "portfolio_company", "related_portfolio_company_id": "SRF", "role_title": "Senior R&D Manager - Chemicals", "start_year": 2016, "end_year": 2022 },
+        { "organization_name": "Gujarat Fluorochemicals", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "NAVINFLUOR", "role_title": "Principal Scientist", "start_year": 2022, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_22",
+      "canonical_name": "Manish Agarwal",
+      "degree": 1,
+      "how_known": "Pune specialty-chem investor meetup contact",
+      "strength": 0.80,
+      "last_interaction_date": "2026-07-28",
+      "current_role": "Director - Catalyst Process Engineering",
+      "current_organization": "Pune Catalytics Consulting",
+      "alma_mater": "COEP Pune",
+      "sector_tags": "Specialty Chemicals, Catalysis",
+      "bio_summary": "Advised Clean Science and Technology on green vapor-phase catalysis (2018-2022) and HALS scale-up.",
+      "employments": [
+        { "organization_name": "Clean Science and Technology Limited", "mapped_company_id": "CLEAN", "rel": "adhoc_company", "related_portfolio_company_id": "CLEAN", "role_title": "Process Scale-Up Advisor", "start_year": 2018, "end_year": 2022 }
+      ]
+    },
+    {
+      "person_id": "syn_23",
+      "canonical_name": "Tanya Mehta",
+      "degree": 2,
+      "bridge_person_id": "syn_20",
+      "bridge_context": "Supplied European CDMO technical specifications to Harshvardhan Patel",
+      "how_known": "2nd-degree via Harshvardhan Patel",
+      "strength": 0.69,
+      "last_interaction_date": null,
+      "current_role": "Agrochemical Raw Material Buyer",
+      "current_organization": "Syngenta Europe Sourcing",
+      "alma_mater": "ETH Zurich",
+      "sector_tags": "Specialty Chemicals, Global Customer",
+      "bio_summary": "Tracks Chinese dumping and Indian CDMO volume recovery across SRF and Navin Fluorine.",
+      "employments": [
+        { "organization_name": "Syngenta Europe Sourcing", "mapped_company_id": null, "rel": "supplier_customer", "related_portfolio_company_id": "SRF", "role_title": "Sourcing Lead", "start_year": 2020, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_24",
+      "canonical_name": "Deepak Sundaram",
+      "degree": 1,
+      "how_known": "Chennai NBFC credit conference speaker & friend",
+      "strength": 0.85,
+      "last_interaction_date": "2026-10-14",
+      "current_role": "Head - Secured MSME Lending",
+      "current_organization": "Shriram Finance",
+      "alma_mater": "Loyola College Chennai; IIM Kozhikode",
+      "sector_tags": "Banking & Financial Services, NBFC & Vehicle Finance",
+      "bio_summary": "Ex-Regional Business Head at Cholamandalam Investment (2015-2022); tracks CV asset quality and QIP capital adequacy.",
+      "employments": [
+        { "organization_name": "Cholamandalam Investment and Finance Company Limited", "mapped_company_id": "CHOLAFIN", "rel": "portfolio_company", "related_portfolio_company_id": "CHOLAFIN", "role_title": "Regional Head - Vehicle Finance", "start_year": 2015, "end_year": 2022 }
+      ]
+    },
+    {
+      "person_id": "syn_25",
+      "canonical_name": "Varun Oberoi",
+      "degree": 1,
+      "how_known": "Former telecom/digital analyst colleague",
+      "strength": 0.84,
+      "last_interaction_date": "2026-11-01",
+      "current_role": "VP - Digital Infra Strategy",
+      "current_organization": "Indus Towers Advisory",
+      "alma_mater": "IIT Delhi; FMS Delhi",
+      "sector_tags": "Energy, Retail & Telecom, Telecom",
+      "bio_summary": "Spent 6 years at Reliance Jio Network & Enterprise Strategy (2017-2023) modeling 5G capex and FTTH ARPU.",
+      "employments": [
+        { "organization_name": "Reliance Industries Limited", "mapped_company_id": "RELIANCE", "rel": "portfolio_company", "related_portfolio_company_id": "RELIANCE", "role_title": "GM - Jio Network Strategy", "start_year": 2017, "end_year": 2023 },
+        { "organization_name": "Reliance Industries Limited", "mapped_company_id": "RELIANCE", "rel": "competitor", "related_portfolio_company_id": "BHARTIARTL", "role_title": "GM - Jio Network Strategy", "start_year": 2017, "end_year": 2023 }
+      ]
+    },
+    {
+      "person_id": "syn_26",
+      "canonical_name": "Aarti Krishnan",
+      "degree": 1,
+      "how_known": "Co-investor syndicate contact in Gurugram",
+      "strength": 0.81,
+      "last_interaction_date": "2026-09-24",
+      "current_role": "Director - Enterprise 5G",
+      "current_organization": "Vodafone Idea Enterprise",
+      "alma_mater": "MDI Gurgaon",
+      "sector_tags": "Telecom, Enterprise Connectivity",
+      "bio_summary": "Ex-Bharti Airtel B2B Strategy Lead (2018-2024); deep visibility into enterprise postpaid churn and B2B margins.",
+      "employments": [
+        { "organization_name": "Bharti Airtel Limited", "mapped_company_id": "BHARTIARTL", "rel": "portfolio_company", "related_portfolio_company_id": "BHARTIARTL", "role_title": "Lead - B2B Telecom Strategy", "start_year": 2018, "end_year": 2024 }
+      ]
+    },
+    {
+      "person_id": "syn_27",
+      "canonical_name": "Karanvir Gill",
+      "degree": 1,
+      "how_known": "Infra sector diligence mentor since 2021",
+      "strength": 0.86,
+      "last_interaction_date": "2026-10-05",
+      "current_role": "SVP - EPC Projects",
+      "current_organization": "Tata Projects",
+      "alma_mater": "IIT Roorkee",
+      "sector_tags": "Industrials & Infrastructure, EPC & Cap Goods",
+      "bio_summary": "Ex-L&T Heavy Engineering & Hydrocarbon EPC Director (2013-2021); tracks Middle East margin discipline and working capital.",
+      "employments": [
+        { "organization_name": "Larsen & Toubro Limited", "mapped_company_id": "LT", "rel": "portfolio_company", "related_portfolio_company_id": "LT", "role_title": "Project Director - Hydrocarbon", "start_year": 2013, "end_year": 2021 }
+      ]
+    },
+    {
+      "person_id": "syn_28",
+      "canonical_name": "Rhea Sen",
+      "degree": 1,
+      "how_known": "Kolkata classmate & FMCG/IT services connector",
+      "strength": 0.87,
+      "last_interaction_date": "2026-11-15",
+      "current_role": "VP - Consumer Brands",
+      "current_organization": "Marico Limited",
+      "alma_mater": "St. Xavier's Kolkata; IIM Calcutta",
+      "sector_tags": "Consumer Staples & IT, FMCG & ITC Infotech",
+      "bio_summary": "Ex-ITC Foods Strategy Manager (2016-2022) and advisor on enterprise digital carve-outs including ITC Infotech.",
+      "employments": [
+        { "organization_name": "ITC Limited", "mapped_company_id": "ITC", "rel": "portfolio_company", "related_portfolio_company_id": "ITC", "role_title": "Strategy Manager - Foods & IT", "start_year": 2016, "end_year": 2022 }
+      ]
+    },
+    {
+      "person_id": "syn_29",
+      "canonical_name": "Aditi Kulkarni",
+      "degree": 1,
+      "how_known": "Consumer retail channel check partner",
+      "strength": 0.82,
+      "last_interaction_date": "2026-08-19",
+      "current_role": "Head - Value Apparel Format",
+      "current_organization": "Reliance Retail Fashion",
+      "alma_mater": "NIFT Mumbai; NMIMS",
+      "sector_tags": "Consumer Discretionary, Value Apparel Retail",
+      "bio_summary": "Led Zudio store-lease rollout at Trent (2019-2024); evaluates store payback and private-label gross margins.",
+      "employments": [
+        { "organization_name": "Trent Limited", "mapped_company_id": "TRENT", "rel": "portfolio_company", "related_portfolio_company_id": "TRENT", "role_title": "Head - Store Expansion (West)", "start_year": 2019, "end_year": 2024 }
+      ]
+    },
+    {
+      "person_id": "syn_30",
+      "canonical_name": "Vivek Deshpande",
+      "degree": 1,
+      "how_known": "Consumer durables distributor & channel expert",
+      "strength": 0.79,
+      "last_interaction_date": "2026-07-09",
+      "current_role": "Director - Solar Pumping",
+      "current_organization": "Havells India",
+      "alma_mater": "VNIT Nagpur",
+      "sector_tags": "Consumer Electricals, Solar Pumps & Appliances",
+      "bio_summary": "Ex-Crompton Greaves Consumer Electricals Pumps & Appliances Lead (2016-2022); knows KUSUM solar tender economics.",
+      "employments": [
+        { "organization_name": "Crompton Greaves Consumer Electricals Limited", "mapped_company_id": "CROMPTON", "rel": "portfolio_company", "related_portfolio_company_id": "CROMPTON", "role_title": "Business Head - Pumps", "start_year": 2016, "end_year": 2022 }
+      ]
+    },
+    {
+      "person_id": "syn_31",
+      "canonical_name": "Kabir Malhotra",
+      "degree": 1,
+      "how_known": "Quick-commerce logistics angel founder",
+      "strength": 0.85,
+      "last_interaction_date": "2026-11-28",
+      "current_role": "Founder",
+      "current_organization": "SwiftNode Micro-Fulfilment",
+      "alma_mater": "IIT Delhi",
+      "sector_tags": "Consumer Internet, Quick Commerce",
+      "bio_summary": "Former Blinkit Dark-Store City Head at Eternal (2021-2024); strong ground pulse on dark-store unit economics & take rates.",
+      "employments": [
+        { "organization_name": "Eternal Limited", "mapped_company_id": "ETERNAL", "rel": "adhoc_company", "related_portfolio_company_id": "ETERNAL", "role_title": "City Head - Dark Store Ops", "start_year": 2021, "end_year": 2024 }
+      ]
+    },
+    {
+      "person_id": "syn_32",
+      "canonical_name": "Raghavendra Rao",
+      "degree": 2,
+      "bridge_person_id": "syn_28",
+      "bridge_context": "Consulted with Rhea Sen during ITC Infotech digital vendor partnerships",
+      "how_known": "2nd-degree via Rhea Sen",
+      "strength": 0.71,
+      "last_interaction_date": null,
+      "current_role": "VP - Digital Alliances",
+      "current_organization": "Happiest Minds Ecosystem",
+      "alma_mater": "IIM Indore",
+      "sector_tags": "Consumer Staples & IT, Information Technology",
+      "bio_summary": "Familiar with ITC Infotech - Happiest Minds strategic combination synergies and delivery overlap.",
+      "employments": [
+        { "organization_name": "Happiest Minds Technologies", "mapped_company_id": null, "rel": "supplier_customer", "related_portfolio_company_id": "ITC", "role_title": "VP - Alliances", "start_year": 2021, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_33",
+      "canonical_name": "Sonia Chhabra",
+      "degree": 2,
+      "bridge_person_id": "syn_01",
+      "bridge_context": "Worked with Vikramaditya Menon on SBI stressed asset & corporate governance committees",
+      "how_known": "2nd-degree via Vikramaditya Menon",
+      "strength": 0.75,
+      "last_interaction_date": null,
+      "current_role": "Head - Institutional Credit",
+      "current_organization": "ICICI Bank",
+      "alma_mater": "SRCC Delhi; IIM Ahmedabad",
+      "sector_tags": "Banking & Financial Services, Private Sector Bank",
+      "bio_summary": "Benchmarking HDFC Bank deposit repricing and LDR normalization vs private banking peers.",
+      "employments": [
+        { "organization_name": "ICICI Bank", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "HDFCBANK", "role_title": "Head - Institutional Credit", "start_year": 2018, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_34",
+      "canonical_name": "Maya Krishnan",
+      "degree": 2,
+      "bridge_person_id": "syn_10",
+      "bridge_context": "Worked with Karthik Balasubramanian on consumer electronics PLI audits",
+      "how_known": "2nd-degree via Karthik Balasubramanian",
+      "strength": 0.70,
+      "last_interaction_date": null,
+      "current_role": "PLI Compliance Director",
+      "current_organization": "Amber Enterprises",
+      "alma_mater": "PEC Chandigarh",
+      "sector_tags": "Electronics Manufacturing, Mobile & Appliance PLI",
+      "bio_summary": "Deep expertise on Dixon Technologies backward camera-module and mobile PLI margin structures.",
+      "employments": [
+        { "organization_name": "Amber Enterprises", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "DIXON", "role_title": "PLI Compliance Director", "start_year": 2020, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_35",
+      "canonical_name": "Arjun Deshpande",
+      "degree": 2,
+      "bridge_person_id": "syn_21",
+      "bridge_context": "Collaborated with Shruti Joshi on Navin Fluorine HPP CDMO customer qualifications",
+      "how_known": "2nd-degree via Shruti Joshi",
+      "strength": 0.68,
+      "last_interaction_date": null,
+      "current_role": "Specialty Fluorine Procurement",
+      "current_organization": "PI Industries",
+      "alma_mater": "IICT Hyderabad",
+      "sector_tags": "Specialty Chemicals, Agro CDMO",
+      "bio_summary": "Tracks Navin Fluorine & SRF CDMO order backlog and fluorine pricing trends.",
+      "employments": [
+        { "organization_name": "PI Industries", "mapped_company_id": null, "rel": "competitor", "related_portfolio_company_id": "NAVINFLUOR", "role_title": "Procurement Lead", "start_year": 2019, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_36",
+      "canonical_name": "Nandini Varma",
+      "degree": 1,
+      "how_known": "Former equity research desk peer covering telecom & infra",
+      "strength": 0.80,
+      "last_interaction_date": "2026-08-05",
+      "current_role": "Head - Tower & Fiber Partnerships",
+      "current_organization": "American Tower India",
+      "alma_mater": "Symbiosis Pune",
+      "sector_tags": "Telecom, Infrastructure",
+      "bio_summary": "Tracks Airtel and Jio rural tower tenancy and spectrum renewal cash flows.",
+      "employments": [
+        { "organization_name": "American Tower India", "mapped_company_id": null, "rel": "supplier_customer", "related_portfolio_company_id": "BHARTIARTL", "role_title": "Head - Fiber Partnerships", "start_year": 2018, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_37",
+      "canonical_name": "Pranav Kulkarni",
+      "degree": 2,
+      "bridge_person_id": "syn_27",
+      "bridge_context": "Worked under Karanvir Gill on L&T power & industrial transmission EPC bids",
+      "how_known": "2nd-degree via Karanvir Gill",
+      "strength": 0.72,
+      "last_interaction_date": null,
+      "current_role": "GM - Grid Projects",
+      "current_organization": "KEC International",
+      "alma_mater": "VJTI Mumbai",
+      "sector_tags": "Industrials & Infrastructure, Power T&D",
+      "bio_summary": "Monitors L&T subsidiary restructuring and domestic substation capex cycles.",
+      "employments": [
+        { "organization_name": "Larsen & Toubro Limited", "mapped_company_id": "LT", "rel": "portfolio_company", "related_portfolio_company_id": "LT", "role_title": "Senior Manager - T&D", "start_year": 2015, "end_year": 2021 }
+      ]
+    },
+    {
+      "person_id": "syn_38",
+      "canonical_name": "Ritu Agarwal",
+      "degree": 1,
+      "how_known": "Ex-NBFC treasury syndication colleague",
+      "strength": 0.77,
+      "last_interaction_date": "2026-06-11",
+      "current_role": "VP - Debt Capital Markets",
+      "current_organization": "Axis Capital Debt Desk",
+      "alma_mater": "JBIMS Mumbai",
+      "sector_tags": "Banking & Financial Services, NBFC Capital Markets",
+      "bio_summary": "Advised on Cholamandalam QIP and diversified NBFC Tier-1 capital raises.",
+      "employments": [
+        { "organization_name": "Axis Capital", "mapped_company_id": null, "rel": "advisor", "related_portfolio_company_id": "CHOLAFIN", "role_title": "VP - DCM", "start_year": 2019, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_39",
+      "canonical_name": "Bharat Ananth",
+      "degree": 1,
+      "how_known": "Synthetic test collision: unrelated textile exporter met at trade show",
+      "strength": 0.45,
+      "last_interaction_date": "2024-02-10",
+      "current_role": "Managing Director",
+      "current_organization": "Ananth Cotton & Textile Mills",
+      "alma_mater": "Gujarat University",
+      "sector_tags": "Textiles",
+      "bio_summary": "Deliberate entity-resolution negative control: 92% name similarity to Bharat Anand (HDFCBANK) with unrelated employer, DIN, education, and sector.",
+      "employments": [
+        { "organization_name": "Ananth Cotton & Textile Mills", "mapped_company_id": null, "rel": "unrelated", "related_portfolio_company_id": null, "role_title": "Managing Director", "start_year": 2010, "end_year": 2026 }
+      ]
+    },
+    {
+      "person_id": "syn_40",
+      "canonical_name": "Shantilal Jain",
+      "degree": 1,
+      "how_known": "Synthetic test ambiguity: briefly introduced at Mumbai FinTech mixer; employment dates unconfirmed",
+      "strength": 0.50,
+      "last_interaction_date": "2025-04-04",
+      "current_role": "Independent Banking Advisor",
+      "current_organization": "Independent Practice",
+      "alma_mater": null,
+      "sector_tags": "Banking & Financial Services",
+      "bio_summary": "Deliberate ambiguous control: shares name & banking theme with HDFC Bank appointee Shanti Lal Jain, but lacks DIN, employer overlap, and verified tenure dates.",
+      "employments": [
+        { "organization_name": "Independent Banking Practice", "mapped_company_id": null, "rel": "advisor", "related_portfolio_company_id": null, "role_title": "Advisor", "start_year": null, "end_year": null }
+      ]
+    },
+    {
+      "person_id": "syn_41",
+      "canonical_name": "S. Damodaran",
+      "degree": 1,
+      "how_known": "Synthetic test collision: Pune automotive forgings plant engineer",
+      "strength": 0.40,
+      "last_interaction_date": "2023-11-12",
+      "current_role": "Plant Head",
+      "current_organization": "Kalyani Auto Forgings",
+      "alma_mater": "Anna University",
+      "sector_tags": "Automotive Forgings",
+      "bio_summary": "Deliberate negative control: high fuzzy similarity to Sun Pharma API CEO S. Damodharan with unrelated auto-forgings career history.",
+      "employments": [
+        { "organization_name": "Kalyani Auto Forgings", "mapped_company_id": null, "rel": "unrelated", "related_portfolio_company_id": null, "role_title": "Plant Head", "start_year": 2012, "end_year": 2026 }
+      ]
+    },
+    {
+      "person_id": "syn_42",
+      "canonical_name": "Sameer Bhargava",
+      "degree": 1,
+      "how_known": "Former clean-energy & refinery capex banker",
+      "strength": 0.78,
+      "last_interaction_date": "2026-07-17",
+      "current_role": "Director - Energy Transition",
+      "current_organization": "GreenGrid Capital Advisors",
+      "alma_mater": "IIT Kanpur; IIM Ahmedabad",
+      "sector_tags": "Energy, Retail & Telecom, New Energy Capex",
+      "bio_summary": "Tracks Reliance Jamnagar solar/electrolyzer gigafactory capex pacing and O2C spreads.",
+      "employments": [
+        { "organization_name": "GreenGrid Capital Advisors", "mapped_company_id": null, "rel": "advisor", "related_portfolio_company_id": "RELIANCE", "role_title": "Director - Energy Transition", "start_year": 2021, "end_year": null }
+      ]
+    }
+  ]
+}
