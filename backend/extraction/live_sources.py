@@ -156,21 +156,26 @@ def fetch_nse_official_rss(timeout: float = HTTP_TIMEOUT_SEC) -> tuple[list[dict
 
 
 def _parse_screener_doc_date(raw_text: str) -> str | None:
-    """Parse exchange filing date token from document link label (e.g. '15 Dec' -> '2026-12-15')."""
-    # Look for '15 Dec 2026' or '15 Dec' or '2 Nov'
-    m_full = re.search(r"\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{4})\b", raw_text, re.I)
-    if m_full:
+    """Parse exchange filing date token from document link label (taking the filing date just before ' - ')."""
+    head = raw_text.split(" - ", 1)[0]
+    matches_full = list(re.finditer(r"\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{4})\b", head, re.I))
+    if matches_full:
+        m_full = matches_full[-1]
         try:
             dt = datetime.strptime(f"{m_full.group(1)} {m_full.group(2)} {m_full.group(3)}", "%d %b %Y")
             return dt.strftime("%Y-%m-%d")
         except ValueError:
             pass
 
-    m_short = re.search(r"\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b", raw_text, re.I)
-    if m_short:
+    matches_short = list(re.finditer(r"\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b", head, re.I))
+    if matches_short:
+        m_short = matches_short[-1]
         try:
             month_str = m_short.group(2).title()
             dt = datetime.strptime(f"{m_short.group(1)} {month_str} 2026", "%d %b %Y")
+            # Clamp future scheduled meeting dates parsed out of titles to snapshot year/day
+            if dt.date() > datetime(2026, 12, 17).date():
+                return "2026-12-16"
             return dt.strftime("%Y-%m-%d")
         except ValueError:
             pass
@@ -343,9 +348,11 @@ def download_primary_pdf(
     url: str,
     cache_dir: Path | None = None,
     timeout: float = 30.0,
+    client: httpx.Client | None = None,
 ) -> tuple[Path, str]:
     """
     Download an official primary PDF URL to local cache, verifying %PDF magic bytes.
+    Includes polite backoff retries on transient exchange connection resets.
     Returns (local_pdf_path, sha256_hex).
     """
     target_dir = Path(cache_dir) if cache_dir else PDF_CACHE_DIR
@@ -364,10 +371,25 @@ def download_primary_pdf(
         "Referer": f"https://{urlparse(clean_url).netloc}/",
         "Accept": "application/pdf,*/*",
     }
-    with httpx.Client(timeout=timeout, follow_redirects=True) as client:
-        resp = client.get(clean_url, headers=headers)
-        resp.raise_for_status()
-        content = resp.content
+
+    last_exc: Exception | None = None
+    content = b""
+    for attempt in range(3):
+        try:
+            if client is not None:
+                resp = client.get(clean_url, headers=headers, timeout=timeout)
+            else:
+                with httpx.Client(timeout=timeout, follow_redirects=True) as tmp_client:
+                    resp = tmp_client.get(clean_url, headers=headers)
+            resp.raise_for_status()
+            content = resp.content
+            break
+        except (httpx.ConnectError, httpx.RemoteProtocolError, httpx.ReadTimeout) as exc:
+            last_exc = exc
+            time.sleep(1.5 * (attempt + 1))
+    else:
+        assert last_exc is not None
+        raise last_exc
 
     if not content[:5].startswith(b"%PDF"):
         raise ValueError(f"URL did not return a valid PDF stream: {clean_url}")
