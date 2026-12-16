@@ -1,0 +1,10 @@
+.cache/
+.git/
+node_modules/
+.next/
+tests/
+requirements-dev.txt
+__pycache__/
+.pytest_cache/
+*.log
+*.pdf
