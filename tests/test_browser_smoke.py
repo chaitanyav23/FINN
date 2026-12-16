@@ -98,7 +98,7 @@ def test_mobile_end_to_end_push_network_pull_and_screenshots():
         page.wait_for_selector("text=Narrative vs. Numbers", timeout=15000)
         page.get_by_role("button", name=re.compile(r"Revenue from Ops", re.I)).click()
         page.get_by_role("dialog", name="Primary-Source Evidence Drawer").wait_for(state="visible", timeout=15000)
-        assert page.locator("a[href*='#page=23']").is_visible()
+        page.locator("a[href*='#page=23']").wait_for(state="visible", timeout=15000)
         if CAPTURE_SCREENSHOTS:
             page.screenshot(path=str(SCREENSHOT_DIR / "mobile_pull_evidence.png"), full_page=False)
         page.get_by_role("button", name="Close Evidence Drawer").click()
