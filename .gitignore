@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Node & Next.js
+node_modules/
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Local build/cache artifacts (not committed)
+.cache/
+data/finn_runtime*.db
+*.log
+playwright-report/
+test-results/
